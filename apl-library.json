@@ -1,0 +1,20 @@
+{
+  "name": "openbb_government_us",
+  "package": "openbb-government-us",
+  "version": "1.0.0",
+  "title": "مكتبة openbb_government_us — مكتبة openbb_government_us للغة APL للغة APL",
+  "description": "مكتبة openbb_government_us للغة APL. كلمات عربية للغة APL تلف حزمة openbb_government_us.",
+  "entry": "openbb_government_us_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openbb-government-us"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openbb_government_us"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openbb_government_us"
+}
